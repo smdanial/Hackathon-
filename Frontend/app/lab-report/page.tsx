@@ -510,7 +510,7 @@ function LabReportPage() {
               </div>
               <div className="flex flex-col gap-1.5">
                 <label htmlFor="report-rank" className={labelClass}>
-                  Teacher&apos;s rank
+                  Teacher&apos;s Title
                 </label>
                 <input
                   id="report-rank"
